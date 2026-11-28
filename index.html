@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Locked Room Files — Pixel Detective Mysteries</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="hud">
+    <button class="btn brand" data-act="lobby" data-s="home" title="Main menu">◈</button><span id="lvl">LEVEL —</span><span id="ttl"></span><span id="clues">CLUES 0/0</span>
+    <span class="sp"></span>
+    <span class="langs" id="langs"></span>
+    <button class="btn alt" id="bNote" data-act="note">Notebook [N]</button>
+    <button class="btn" id="bDed" data-act="deduce">Make Deduction [D]</button>
+    <button class="btn alt hidden" id="bMap" data-act="map">Map [Tab]</button>
+    <button class="btn dim" id="bRestart" data-act="restart">Restart</button>
+    <button class="btn dim" id="bMenu" data-act="menu">Cases [Esc]</button>
+    <button class="btn dim" data-act="mute" id="bMute">Sound: On</button>
+  </div>
+  <div id="stage"><div id="wrap">
+    <canvas id="cv" width="320" height="192"></canvas>
+    <div id="prompt" class="hidden" data-act="inspectNear"></div>
+    <div id="caption" class="hidden"></div>
+    <div id="toast" class="hidden"></div>
+  </div></div>
+  <div id="foot"><kbd>WASD</kbd>/<kbd>Arrows</kbd> move · <kbd>E</kbd>/<kbd>Space</kbd> inspect · <kbd>N</kbd> notebook · <kbd>D</kbd> deduce · <kbd>M</kbd> mute · or click / tap to walk and inspect</div>
+</div>
+<div id="lobby" class="hidden"><canvas id="lcv"></canvas><div id="lobbyUI"></div></div>
+<div id="ov" class="hidden"><div id="panel"></div></div>
+
+<script src="js/core/util.js"></script>
+<script src="js/core/save.js"></script>
+<script src="js/core/audio.js"></script>
+<script src="js/gfx/props.js"></script>
+<script src="js/gfx/backgrounds.js"></script>
+<script src="js/gfx/sprites.js"></script>
+<script src="js/lang/en/ui.js"></script>
+<script src="js/lang/en/lobby.js"></script>
+<script src="js/lang/en/part1.js"></script>
+<script src="js/lang/en/smile.js"></script>
+<script src="js/lang/hy/ui.js"></script>
+<script src="js/lang/hy/lobby.js"></script>
+<script src="js/lang/hy/part1.js"></script>
+<script src="js/lang/hy/smile.js"></script>
+<script src="js/lang/ru/ui.js"></script>
+<script src="js/lang/ru/lobby.js"></script>
+<script src="js/lang/ru/part1.js"></script>
+<script src="js/lang/ru/smile.js"></script>
+<script src="js/lang/fr/ui.js"></script>
+<script src="js/lang/fr/lobby.js"></script>
+<script src="js/lang/fr/part1.js"></script>
+<script src="js/lang/fr/smile.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/lang/en/levels.js"></script>
+<script src="js/lang/hy/levels.js"></script>
+<script src="js/lang/ru/levels.js"></script>
+<script src="js/lang/fr/levels.js"></script>
+<script src="js/data/levels.js"></script>
+<script src="js/data/levels/01_rue.js"></script>
+<script src="js/data/levels/02_band.js"></script>
+<script src="js/data/levels/03_inv.js"></script>
+<script src="js/data/levels/04_dog.js"></script>
+<script src="js/data/levels/05_sword.js"></script>
+<script src="js/data/levels/06_cell.js"></script>
+<script src="js/data/levels/07_coffins.js"></script>
+<script src="js/data/levels/08_yellow.js"></script>
+<script src="js/data/levels/09_none.js"></script>
+<script src="js/data/levels/10_ackroyd.js"></script>
+<script src="js/data/levels/11_orient.js"></script>
+<script src="js/data/levels/12_orange.js"></script>
+<script src="js/data/levels/13_smile.js"></script>
+<script src="js/game/state.js"></script>
+<script src="js/game/story.js"></script>
+<script src="js/game/world.js"></script>
+<script src="js/game/city.js"></script>
+<script src="js/game/minigames.js"></script>
+<script src="js/game/ui.js"></script>
+<script src="js/game/lobby.js"></script>
+<script src="js/game/recon.js"></script>
+<script src="js/game/input.js"></script>
+<script src="js/game/debug.js"></script>
+<script src="js/game/main.js"></script>
+</body>
+</html>
